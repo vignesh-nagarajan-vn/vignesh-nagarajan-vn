@@ -16,15 +16,15 @@
   </a>
 </p>
 
-**Experience** · Currently at [American Airlines](https://github.com/vignesh-nagarajan-vn/American-Airlines-F26) (SWE). Previously at Deloitte (Tech Consulting), Jetson (SWE), Qurios Ventures (FTM)
+**Experience** · Most recently at [American Airlines](https://github.com/vignesh-nagarajan-vn/American-Airlines-F26) (SWE). Previously at Deloitte (Tech Consulting), Jetson (SWE), Qurios Ventures (FTM)
 
 **Recognition** · 6× Hackathon Winner · [Congressional App Challenge Winner](https://github.com/vignesh-nagarajan-vn/Chronos) · Mu Alpha Theta National Scholar · SANS-GIAC National Cyber Scholar · 2× AMC/AreteLabs Math National Champion · 2× AzSEF Grand Award Winner & ISEF Alternate
 
 **Open Source**
 
+- **[PyTorch](https://github.com/pytorch/pytorch)**: fixed a distributed send/receive hang ([#208222](https://github.com/pytorch/pytorch/pull/208222)) and DataLoader error masking ([#208221](https://github.com/pytorch/pytorch/pull/208221))
 - **Yahoo [yfinance](https://github.com/ranaroussi/yfinance)**: three fixes covering half of new features shipped in [v1.6.0](https://github.com/ranaroussi/yfinance/releases/tag/1.6.0) ([#2900](https://github.com/ranaroussi/yfinance/pull/2900), [#2901](https://github.com/ranaroussi/yfinance/pull/2901), [#2903](https://github.com/ranaroussi/yfinance/pull/2903))
-- **Microsoft [qlib](https://github.com/microsoft/qlib)**: fixed instrument-file corruption ([#2302](https://github.com/microsoft/qlib/pull/2302)) and aligned the black pre-commit hook with CI ([#2303](https://github.com/microsoft/qlib/pull/2303))
-- **[PyTorch](https://github.com/pytorch/pytorch)**: fixed DataLoader error masking ([#208221](https://github.com/pytorch/pytorch/pull/208221)) and a distributed send/receive hang ([#208222](https://github.com/pytorch/pytorch/pull/208222))
+- **Microsoft [qlib](https://github.com/microsoft/qlib)**: fixed instrument-file writes that turned dates into tickers ([#2302](https://github.com/microsoft/qlib/pull/2302)), plus a CI fix ([#2303](https://github.com/microsoft/qlib/pull/2303))
 
 **Papers**
 
