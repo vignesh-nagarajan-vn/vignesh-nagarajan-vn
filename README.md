@@ -16,9 +16,9 @@
   </a>
 </p>
 
-**Experience** · Most recently at [American Airlines](https://github.com/vignesh-nagarajan-vn/American-Airlines-F26) (SWE). Previously at Deloitte (Tech Consulting), Jetson (SWE), Qurios Ventures (FTM)
+**Experience** · Recently at [American Airlines](https://github.com/vignesh-nagarajan-vn/American-Airlines-F26) (SWE). Previously at Deloitte (Tech Consulting), Jetson (SWE), Qurios Ventures (FTM)
 
-**Recognition** · 6× Hackathon Winner · [Congressional App Challenge Winner](https://github.com/vignesh-nagarajan-vn/Chronos) · Mu Alpha Theta National Scholar · SANS-GIAC National Cyber Scholar · 2× AMC/AreteLabs Math National Champion · 2× AzSEF Grand Award Winner & ISEF Alternate
+**Recognition** · [6× Hackathon Winner](https://devpost.com/vignesh-nagarajan-vn) · [Congressional App Challenge Winner](https://github.com/vignesh-nagarajan-vn/Chronos) · Mu Alpha Theta National Scholar · SANS-GIAC National Cyber Scholar · 2× AMC/AreteLabs Math National Champion · 2× AzSEF Grand Award Winner & ISEF Alternate
 
 **Open Source**
 
