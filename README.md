@@ -28,7 +28,7 @@
 
 **Papers**
 
-- Lipschitz Stability of Liquidation Cascades under Learned-Model Error, AAAAI FinFM 2027
+- Lipschitz Stability of Liquidation Cascades under Learned-Model Error, AAAI FinFM 2027
 - [*REFLEX: Reflexive Equilibrium Fixed-point Learning for Endogenous eXchanges*](https://doi.org/10.1145/3858063.3858863), ACM ICAIF 2026
 - [*Herd Immunity and Learning Externalities in Markets of Shared Foundation Models*](https://css-japan.com/abcss2026/), IEEE ABCSS 2026
 - [*CANVAS: Captioning Art with Narrative Visual-Audio AI Systems*](https://doi.org/10.48550/arxiv.2606.09846), Springer Nature UAIS 2026
