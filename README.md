@@ -37,4 +37,4 @@
 
 
 
-_I build with [Claude Code](https://github.com/vignesh-nagarajan-vn/claude-workflow-skills) and [Lyra](https://github.com/vignesh-nagarajan-vn/Lyra-Server), my <$300 AI workstation (32GB VRAM)._
+_I build with [Claude Code](https://github.com/vignesh-nagarajan-vn/claude-workflow-skills) and [Lyra](https://github.com/vignesh-nagarajan-vn/Lyra-Server), my <$300 AI workstation (32GB VRAM), bridged by [Headroom](https://github.com/vignesh-nagarajan-vn/Headroom)._
